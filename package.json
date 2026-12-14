@@ -1,17 +1,14 @@
 {
-  "name": "prime-dash-bot",
+  "name": "prime-dash-tournament-bot",
   "version": "1.0.0",
-  "description": "Bot de torneios PRIME DASH para Discord",
+  "description": "Bot Discord para gerenciamento de torneios PRIME DASH",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "deploy": "node deploy-commands.js"
   },
-  "engines": {
-    "node": ">=18.17.0"
-  },
   "dependencies": {
-    "discord.js": "^14.16.3",
-    "dotenv": "^16.4.5"
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
   }
 }
